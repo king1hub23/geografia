@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuestionario Educativo: Comunicación y Pasos Internacionales entre Argentina y Uruguay</title>
+    <style>
+        /* Estilos generales */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #e8f5e8; /* Verde claro */
+            color: #333;
+            text-align: center;
+        }
+        h1 {
+            color: #2e7d32; /* Verde oscuro */
+            margin-bottom: 20px;
+        }
+        h2 {
+            color: #388e3c;
+        }
+        /* Estilos para secciones */
+        section {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        /* Ocultar secciones por defecto, mostrar solo la actual con :target */
+        section:not(:target) {
+            display: none;
+        }
+        section:target {
+            display: block;
+        }
+        /* Mostrar introducción por defecto */
+        #introduccion {
+            display: block;
+        }
+        /* Estilos para preguntas */
+        .pregunta {
+            margin-bottom: 30px;
+            text-align: left;
+        }
+        .opciones {
+            margin-left: 20px;
+        }
+        label {
+            display: block;
+            margin: 10px 0;
+            padding: 10px;
+            background-color: #f1f8e9; /* Verde muy claro */
+            border: 1px solid #c8e6c9;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        label:hover {
+            background-color: #dcedc8;
+        }
+        /* Estilos para inputs (ocultos) */
+        input[type="radio"] {
+            display: none;
+        }
+        /* Cuando está checked, cambiar color del label */
+        input[type="radio"]:checked + label {
+            background-color: #4caf50; /* Verde para seleccionado */
+            color: white;
+        }
+        /* Feedback oculto por defecto */
+        .feedback-correcto, .feedback-incorrecto {
+            display: none;
+            margin-top: 10px;
+            padding: 5px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        .feedback-correcto {
+            color: #2e7d32;
+            background-color: #e8f5e8;
+        }
+        .feedback-incorrecto {
+            color: #d32f2f;
+            background-color: #ffebee;
+        }
+        /* Mostrar feedback cuando el input correspondiente esté checked */
+        input[value="correcto"]:checked + label .feedback-correcto {
+            display: block;
+        }
+        input[value="incorrecto"]:checked + label .feedback-incorrecto {
+            display: block;
+        }
+        /* Botones de navegación */
+        .boton {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #0277bd; /* Azul */
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        .boton:hover {
+            background-color: #01579b;
+        }
+        /* Estilos para conclusión */
+        #conclusion {
+            background-color: #fff3e0; /* Naranja claro */
+            border: 2px solid #ffb74d;
+        }
+        #conclusion h2 {
+            color: #e65100;
+        }
+        /* Estilo para el puntaje */
+        #puntaje {
+            font-size: 1.2em;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Cuestionario Educativo: Comunicación y Pasos Internacionales entre Argentina y Uruguay</h1>
+
+    <!-- Introducción -->
+    <section id="introduccion">
+        <h2>¡Bienvenido al Cuestionario de Repaso!</h2>
+        <p>Responde las preguntas para repasar sobre la comunicación y los pasos internacionales entre Argentina y Uruguay. Cada respuesta mostrará si es correcta o incorrecta.</p>
+        <p>¡Vamos a empezar!</p>
+        <a href="#pregunta1" class="boton">Comenzar</a>
+    </section>
+
+    <!-- Pregunta 1: Verdadero/Falso sobre importancia -->
+    <section id="pregunta1">
+        <h2>Pregunta 1</h2>
+        <div class="pregunta">
+            <p><strong>¿Verdadero o Falso? La comunicación entre Argentina y Uruguay es importante para promover el comercio y el turismo.</strong></p>
+            <div class="opciones">
+                <input type="radio" id="p1-verdadero" name="p1" value="correcto">
+                <label for="p1-verdadero">
+                    Verdadero
+                    <span class="feedback-correcto">¡Correcto! Facilita el intercambio económico y cultural.</span>
+                </label>
+                <input type="radio" id="p1-falso" name="p1" value="incorrecto">
+                <label for="p1-falso">
+                    Falso
+                    <span class="feedback-incorrecto">Incorrecto. Es muy importante para comercio y turismo.</span>
+                </label>
+            </div>
+        </div>
+        <a href="#pregunta2" class="boton">Siguiente</a>
+    </section>
+
+    <!-- Pregunta 2: Múltiple sobre puentes -->
+    <section id="pregunta2">
+        <h2>Pregunta 2</h2>
+        <div class="pregunta">
+            <p><strong>¿Cuál es un ejemplo de puente internacional entre Argentina y Uruguay?</strong></p>
+            <div class="opciones">
+                <input type="radio" id="p2-artigas" name="p2" value="correcto">
+                <label for="p2-artigas">
+                    Puente General Artigas
+                    <span class="feedback-correcto">¡Correcto! Conecta Concordia (Argentina) con Salto (Uruguay).</span>
+                </label>
+                <input type="radio" id="p2-eiffel" name="p2" value="incorrecto">
+                <label for="p2-eiffel">
+                    Torre Eiffel
+                    <span class="feedback-incorrecto">Incorrecto. El Puente General Artigas es un ejemplo real.</span>
+                </label>
+                <input type="radio" id="p2-libertador" name="p2" value="incorrecto">
+                <label for="p2-libertador">
+                    Puente Libertador
+                    <span class="feedback-incorrecto">Incorrecto. El Puente General Artigas es un ejemplo real.</span>
+                </label>
+            </div>
+        </div>
+        <a href="#pregunta3" class="boton">Siguiente</a>
+    </section>
+
+    <!-- Pregunta 3: Verdadero/Falso sobre pasos fluviales -->
+    <section id="pregunta3">
+        <h2>Pregunta 3</h2>
+        <div class="pregunta">
+            <p><strong>¿Verdadero o Falso? Los pasos fluviales permiten cruzar ríos sin necesidad de puentes fijos, usando barcazas o ferris.</strong></p>
+            <div class="opciones">
+                <input type="radio" id="p3-verdadero" name="p3" value="correcto">
+                <label for="p3-verdadero">
+                    Verdadero
+                    <span class="feedback-correcto">¡Correcto! Son una forma eficiente de transporte acuático.</span>
+                </label>
+                <input type="radio" id="p3-falso" name="p3" value="incorrecto">
+                <label for="p3-falso">
+                    Falso
+                    <span class="feedback-incorrecto">Incorrecto. Sí permiten cruces fluviales.</span>
+                </label>
+            </div>
+        </div>
+        <a href="#pregunta4" class="boton">Siguiente</a>
+    </section>
+
+    <!-- Pregunta 4: Múltiple sobre cultura -->
+    <section id="pregunta4">
+        <h2>Pregunta 4</h2>
+        <div class="pregunta">
+            <p><strong>¿Cuál es un aspecto cultural compartido entre Argentina y Uruguay?</strong></p>
+            <div class="opciones">
+                <input type="radio" id="p4-mate" name="p4" value="correcto">
+                <label for="p4-mate">
+                    El mate
+                    <span class="feedback-correcto">¡Correcto! Mate, tango y fútbol son tradiciones compartidas.</span>
+                </label>
+                <input type="radio" id="p4-sushi" name="p4" value="incorrecto">
+                <label for="p4-sushi">
+                    El sushi
+                    <span class="feedback-incorrecto">Incorrecto. Mate, tango y fútbol unen a ambos países.</span>
+                </label>
+                <input type="radio" id="p4-tango" name="p4" value="correcto">
+                <label for="p4-tango">
+                    El tango
+                    <span class="feedback-correcto">¡Correcto! Mate, tango y fútbol son tradiciones compartidas.</span>
+                </label>
+                <input type="radio" id="p4-futbol" name="p4" value="correcto">
+                <label for="p4-futbol">
+                    El fútbol
+                    <span class="feedback-correcto">¡Correcto! Mate, tango y fútbol son tradiciones compartidas.</span>
+                </label>
+            </div>
+        </div>
+        <a href="#pregunta5" class="boton">Siguiente</a>
+    </section>
+
+    <!-- Pregunta 5: Verdadero/Falso sobre importancia económica/social/turística -->
+    <section id="pregunta5">
+        <h2>Pregunta 5</h2>
+        <div class="pregunta">
+            <p><strong>¿Verdadero o Falso? Los pasos internacionales, como puertos y puentes, mejoran la economía al facilitar exportaciones e importaciones entre Argentina y Uruguay.</strong></p>
+            <div class="opciones">
+                <input type="radio" id="p5-verdadero" name="p5" value="correcto">
+                <label for="p5-verdadero">
+                    Verdadero
+                    <span class="feedback-correcto">¡Correcto! También promueven el turismo y las relaciones sociales.</span>
+                </label>
+                <input type="radio" id="p5-falso" name="p5" value="incorrecto">
+                <label for="p5-falso">
+                    Falso
+                    <span class="feedback-incorrecto">Incorrecto. Son clave para el desarrollo económico y social.</span>
+                </label>
+            </div>
+        </div>
+        <a href="#conclusion" class="boton" onclick="calcularPuntaje()">Ver Resultados</a>
+    </section>
+
+    <!-- Conclusión -->
+    <section id="conclusion">
+        <h2>¡Muy bien! Ahora sabés más sobre la comunicación y los pasos internacionales que unen a Argentina y Uruguay.</h2>
+        <p>Estos enlaces fortalecen nuestra integración regional. ¡Seguí aprendiendo!</p>
+        <div id="puntaje"></div>
+        <a href="#introduccion" class="boton">Repasar de Nuevo</a>
+    </section>
+
+    <script>
+        function calcularPuntaje() {
+            // IDs de las opciones correctas
+            const correctas = ['p1-verdadero', 'p2-artigas', 'p3-verdadero', 'p4-mate', 'p4-tango', 'p4-futbol', 'p5-verdadero'];
+            let correctasSeleccionadas = 0;
+
+            // Verificar cuáles están checked
+            correctas.forEach(id => {
+                if (document.getElementById(id).checked) {
+                    correctasSeleccionadas++;
+                }
+            });
+
+            // Puntaje: cada correcta 20 puntos, máximo 100
+            const puntos = correctasSeleccionadas * 20;
+            let mensaje = `Puntos: ${puntos}/100. `;
+
+            if (puntos === 100) {
+                mensaje += "¡Excelente!";
+            } else if (puntos >= 80) {
+                mensaje += "Muy bueno.";
+            } else if (puntos >= 60) {
+                mensaje += "Bueno.";
+            } else {
+                mensaje += "Regular.";
+            }
+
+            document.getElementById('puntaje').textContent = mensaje;
+        }
+    </script>
+</body>
+</html>
